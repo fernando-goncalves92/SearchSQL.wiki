@@ -16,7 +16,7 @@ Click "Ok" to copy the format of the connection string and replace the "#" with 
 
 ![string connection format](https://user-images.githubusercontent.com/44470855/110876724-d8546380-82b6-11eb-8e1d-971d9671e30e.png)
 
-filling all fields, test the connection string. 
+After filling all fields, test the connection string. 
 
 ![connection added](https://user-images.githubusercontent.com/44470855/110877017-6e888980-82b7-11eb-804e-1220920eb69f.png)
 
